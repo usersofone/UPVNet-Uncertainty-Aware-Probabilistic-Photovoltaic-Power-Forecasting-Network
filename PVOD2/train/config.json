@@ -1,0 +1,16 @@
+{
+  "paths": {
+    "preprocessed_root": "/root/PVOD/preprocessed2",
+    "results_root": "/root/PVOD/results"
+  },
+  "datasets": "station01",
+  "model": {
+    "seq_len": 96,
+    "pred_len": 1
+  },
+  "training": {
+    "batch_size": 32,
+    "epochs": 50,
+    "lr": 0.001
+  }
+}
